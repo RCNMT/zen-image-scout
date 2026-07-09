@@ -1,13 +1,3 @@
-// ==UserScript==
-// @name         Zen Image Scout
-// @namespace    zen-mods
-// @version      1.0.0
-// @description  Hold Ctrl + hover an image to see its render size and original size, either as a popup that follows the cursor or a fixed top-right panel.
-// @match        *://*/*
-// @grant        none
-// @run-at       document-start
-// ==/UserScript==
-
 /**
  * Zen Image Scout
  * ----------------
